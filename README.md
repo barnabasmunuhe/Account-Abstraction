@@ -265,6 +265,4 @@ This project is part of a deeper exploration into:
 
 Ongoing improvements will focus on scripting, deployment, and architecture.
 
-```
 That’s what makes it hit *professional level*.
-```
